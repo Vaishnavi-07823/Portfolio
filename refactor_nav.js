@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-
+ 
 // Rename projects.html to labs.html first
 if (fs.existsSync('projects.html')) {
   fs.renameSync('projects.html', 'labs.html');
